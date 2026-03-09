@@ -1,0 +1,37 @@
+{
+  "name": "orbit-storage",
+  "version": "1.0.0",
+  "description": "Unified storage abstraction for TitanPL. Seamlessly switch between local filesystem and cloud providers like S3 or Cloudflare R2.",
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "drivers",
+    "utils",
+    "LICENSE",
+    "README.md",
+    "titan.json"
+  ],
+  "types": "index.d.ts",
+  "keywords": [
+    "titanpl",
+    "titan",
+    "orbit-storage",
+    "storage",
+    "store",
+    "s3",
+    "cloudflare"
+  ],
+  "license": "MIT",
+  "author": "Orbit HTTP Community",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@titanpl/core": "^26.17.1",
+    "@titanpl/native": "^2.0.4",
+    "@titanpl/node": "^26.17.1",
+    "orbit-http": "^1.0.1"
+  }
+}

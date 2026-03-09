@@ -1,0 +1,26 @@
+# Source Control
+.git/
+.gitignore
+
+# Build Configs (if not needed for runtime)
+.eslintrc*
+.prettierrc*
+.babelrc*
+
+# Environments
+.env
+
+# Logs
+*.log
+npm-debug.log*
+
+# TitanPL dev artifacts
+.titan/
+.gemini/
+titan.json
+
+# Development directories
+test/
+tests/
+examples/
+docs/

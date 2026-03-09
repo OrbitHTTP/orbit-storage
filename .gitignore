@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+build/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Environments
+.env
+.env.local
+
+# TitanPL dev artifacts
+.titan/
+.gemini/
